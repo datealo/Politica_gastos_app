@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Política de Privacidad — Finanzas Personales</title>
+  <meta name="description" content="Política de privacidad de la aplicación Finanzas Personales — cómo recolectamos, usamos y protegemos tus datos." />
+  <style>
+    :root{
+      --bg: #f5f5f5;
+      --card: #ffffff;
+      --accent: #00C853; /* verde claro */
+      --muted: #6b6b6b; /* gris */
+      --dark: #000000;
+      --maxw: 900px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{
+      background: var(--bg);
+      color: var(--dark);
+      margin:0;
+      padding:24px;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      max-width:var(--maxw);
+      width:100%;
+    }
+    header{
+      background: linear-gradient(90deg, rgba(0,200,83,0.15), rgba(0,0,0,0.02));
+      padding:20px;
+      border-radius:12px;
+      margin-bottom:16px;
+      display:flex;
+      align-items:center;
+      gap:16px;
+    }
+    .logo{
+      width:64px;
+      height:64px;
+      background:var(--dark);
+      border-radius:12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    }
+    h1{ margin:0; font-size:20px;}
+    p.lead{ color:var(--muted); margin:6px 0 0 0;}
+    main{
+      margin-top:12px;
+      background:var(--card);
+      border-radius:12px;
+      padding:20px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.04);
+    }
+    h2{ color:var(--dark); margin-top:20px; }
+    ul{ margin:8px 0 16px 20px;}
+    table{ width:100%; border-collapse:collapse; margin:8px 0 16px 0;}
+    th,td{ padding:10px; border-bottom:1px solid #efefef; text-align:left; }
+    .small{ color:var(--muted); font-size:0.95rem;}
+    .notice{ background:rgba(0,200,83,0.07); border-left:4px solid var(--accent); padding:12px; border-radius:6px; margin:12px 0;}
+    footer{ margin-top:18px; color:var(--muted); font-size:0.9rem; text-align:center;}
+    a{ color:var(--accent); text-decoration:none; }
+    @media (max-width:520px){
+      header{ flex-direction:row; gap:12px; }
+      .logo{ width:52px; height:52px; font-size:18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <div class="logo">FP</div>
+      <div>
+        <h1>Política de Privacidad — Finanzas Personales</h1>
+        <p class="lead">Fecha de vigencia: <strong>1 de noviembre de 2025</strong></p>
+      </div>
+    </header>
+
+    <main>
+      <p class="small">
+        Esta Política de Privacidad describe qué datos recopilamos cuando usas la aplicación <strong>Finanzas Personales</strong>,
+        cómo los utilizamos, con quién los compartimos y los derechos que tienes. Al usar la app aceptas las prácticas descritas en este documento.
+      </p>
+
+      <h2>1. Información que recopilamos</h2>
+      <p class="small">Recopilamos dos tipos principales de datos: datos personales y datos de uso / técnicos.</p>
+
+      <h3>1.1 Datos personales</h3>
+      <ul>
+        <li><strong>Email y nombre:</strong> cuando te registras con correo/contraseña o con Google (Autenticación gestionada por Appwrite).</li>
+        <li><strong>Transacciones financieras:</strong> registros que tú introduces en la app (monto, descripción, categoría, fecha, tipo — gasto/ingreso). Estos datos son necesarios para la funcionalidad de la app.</li>
+      </ul>
+
+      <h3>1.2 Datos técnicos y de uso</h3>
+      <ul>
+        <li><strong>Device / información técnica:</strong> tipo de dispositivo, versión de sistema y datos de diagnóstico que nos ayudan a depurar errores (puede incluir identificadores anónimos).</li>
+        <li><strong>Registros de actividad:</strong> eventos de uso anónimos para estadísticas y mejoras (sin asociarlos a información personal salvo cuando es necesario para soporte).</li>
+      </ul>
+
+      <h2>2. Cómo usamos tus datos</h2>
+      <ul>
+        <li><strong>Funcionalidad principal:</strong> almacenar y mostrar tus ingresos/gastos para que puedas gestionar tus finanzas personales.</li>
+        <li><strong>Autenticación y seguridad:</strong> gestionar sesiones y acceso (Appwrite).</li>
+        <li><strong>Mejoras y diagnóstico:</strong> detectar y corregir errores, mejorar la experiencia.</li>
+        <li><strong>Soporte:</strong> si nos contactas con un problema, usaremos la información proporcionada para ayudarte.</li>
+      </ul>
+
+      <h2>3. Base legal y consentimiento</h2>
+      <p class="small">
+        La recopilación y tratamiento de tus datos se realiza con tu consentimiento (registro y uso activo de la app) y
+        cuando es necesario para ejecutar el servicio que solicitaste (gestión de transacciones). Puedes revocar tu consentimiento
+        en cualquier momento cerrando tu cuenta o solicitando la eliminación de datos (ver sección "Tus derechos").
+      </p>
+
+      <h2>4. Compartir datos con terceros</h2>
+      <p class="small">Para operar la app utilizamos servicios de terceros que actúan como procesadores de datos:</p>
+      <table>
+        <thead>
+          <tr><th>Proveedor</th><th>Uso</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Appwrite</td><td>Back-end y base de datos (autenticación, almacenamiento de transacciones).</td></tr>
+          <tr><td>Google</td><td>Proveedor OAuth para inicio de sesión con Google (si eliges ese método).</td></tr>
+        </tbody>
+      </table>
+      <p class="small">
+        Estos proveedores tienen sus propias políticas de privacidad y siguen las leyes aplicables. No vendemos tus datos a terceros.
+      </p>
+
+      <h2>5. Retención de datos</h2>
+      <p class="small">
+        Conservaremos tus datos personales y de transacciones mientras tu cuenta exista o durante el tiempo necesario para los fines descritos.
+        Si solicitas eliminación, borraremos tu información de nuestros sistemas en la medida permitida por la ley y por limitaciones técnicas.
+      </p>
+
+      <h2>6. Seguridad</h2>
+      <p class="small">
+        Implementamos medidas razonables de seguridad (transmisión por TLS/HTTPS, almacenamiento protegido en Appwrite, buenas prácticas en el cliente)
+        para proteger tus datos. Sin embargo, ninguna transmisión por Internet o almacenamiento es 100% seguro.
+      </p>
+
+      <div class="notice">
+        <strong>Recomendación:</strong> no compartas tu contraseña y usa medidas de seguridad en tu dispositivo (bloqueo, PIN).
+      </div>
+
+      <h2>7. Tus derechos</h2>
+      <p class="small">Dependiendo de tu jurisdicción, puedes tener derecho a:</p>
+      <ul>
+        <li>Acceder a los datos que tenemos sobre ti.</li>
+        <li>Solicitar la corrección de datos inexactos.</li>
+        <li>Solicitar la eliminación de tu cuenta y datos personales.</li>
+        <li>Solicitar la portabilidad de tus datos (exportación).</li>
+      </ul>
+      <p class="small">
+        Para ejercer cualquiera de estos derechos contáctanos a: <a href="mailto:datealotodo@gmail.com">datealotodo@gmail.com</a>.
+      </p>
+
+      <h2>8. Eliminación de la cuenta y datos</h2>
+      <p class="small">
+        Si deseas eliminar tu cuenta y todos los datos asociados, envía una solicitud a <a href="mailto:datealotodo@gmail.com">datealotodo@gmail.com</a>
+        indicando tu identificador de usuario (email). Responderemos y procesaremos la eliminación conforme a la ley aplicable.
+      </p>
+
+      <h2>9. Privacidad de menores</h2>
+      <p class="small">
+        La app no está dirigida a menores de 13 años (o la edad aplicable en tu país). Si eres padre o tutor y descubres que un menor
+        ha enviado datos sin consentimiento, contacta con nosotros para solicitar la eliminación.
+      </p>
+
+      <h2>10. Cambios en esta política</h2>
+      <p class="small">
+        Podemos actualizar esta Política de Privacidad por cambios en la app o la ley. Publicaremos la nueva política en esta misma URL
+        y actualizaremos la "Fecha de vigencia" al inicio.
+      </p>
+
+      <h2>11. Contacto</h2>
+      <p class="small">
+        Responsable: <strong>Datealo</strong><br />
+        Correo: <a href="mailto:datealotodo@gmail.com">datealotodo@gmail.com</a><br />
+        <!-- Sitio web: <a href="https://tu-sitio.com" target="_blank" rel="noopener">https://tu-sitio.com</a> -->
+      </p>
+
+      <hr />
+
+      <p class="small">
+        <strong>Notas técnicas para Play Store:</strong> esta política describe los datos personales recogidos (correo electrónico, datos de transacciones),
+        usos (funcionalidad y soporte), y terceros (Appwrite, Google OAuth). Asegúrate de que las respuestas en la sección "Data safety"
+        del Play Console coincidan con lo declarado aquí (marcar que recopilas información de identificación personal y datos financieros si aplica).
+      </p>
+
+      <footer>
+        <p class="small">© <span id="year"></span> Datealo — Política de privacidad para <strong>Finanzas Personales</strong>.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // Poner año automático
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
